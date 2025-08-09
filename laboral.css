@@ -1,0 +1,1041 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+    box-sizing: border-box;
+}
+
+
+.divmenuicon{
+  display: none;
+}
+
+
+body{
+       background: linear-gradient(rgb(250, 250, 239),rgb(254, 255, 245));
+}
+
+
+.header {
+background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    padding: 1.8vh;
+}
+
+.header-container {
+    width: 100%;
+  height: 6vh;
+    margin: 0 auto;
+    display: flex;
+  justify-content: space-between;
+
+    align-items: center;
+}
+
+.location {
+    display: flex;
+    align-items: center; color: antiquewhite;
+    gap: 1vh; margin-left: 4vh;
+}
+
+.location-icon {
+    height: 4.9vh;
+    width: auto;
+}
+
+.direccion {
+    font-family: "Manuale"; padding-left: 1vh;
+    font-size: 1.9vh; margin-right: 5vh;
+}
+
+.header-nav {
+
+    gap: 3vh;  
+}
+
+.anav {
+    font-family: "Manuale";
+background-color: transparent;
+border: transparent;   text-align: center;
+border-radius: 10px;  
+  height: 5vh; margin-right: 7vh;
+  width:12.9vh; 
+color: antiquewhite;
+    cursor: pointer; 
+ font-size: 2vh; text-decoration: none;
+}
+
+.anav:hover {
+font-weight: 900;
+}
+
+
+
+
+
+
+.a-caer{ color: antiquewhite;;
+    text-decoration: none; padding-top: 4vh;
+}
+
+.a-caer:hover{ filter: drop-shadow(0px 0px 0.1vh gray);
+    font-weight: 600;
+}
+
+
+.btnareas{  
+
+}
+
+
+.div-areas-abajo{
+position: relative; padding-top: 25px;
+padding-bottom: 25px;
+display: inline-block; 
+}
+
+
+.caer-areas{      font-family: "Manuale";
+display: none;   border-top: 0.4vh solid rgb(1, 175, 59); 
+position: absolute;   
+margin-top:9%; 
+padding-left: 1.5vh;
+font-size: 1.9vh; 
+padding-bottom: 4.5vh; border-radius: 1vh;
+padding-right: 1.5vh;
+transform: translate(-50% -50%);
+background: black;
+margin-left: -5vh;
+}
+
+.div-areas-abajo:hover .caer-areas{
+    display: flex; flex-direction: column;
+cursor: pointer; 
+    z-index: 12;
+}
+
+
+
+.sectionportada{
+  
+}
+
+
+
+.divportada{
+    width: 100%;
+
+position: relative;
+}
+
+.body{
+    background-color: black;
+}
+
+
+.divportada img{
+    width: 100%;
+    height: 38vh;
+    object-fit: cover;
+
+
+ filter: contrast(2.1) brightness(0.3) hue-rotate(-9deg)  ;
+
+
+
+
+}
+
+.texto-encima-div{
+    position: absolute;
+    transform: translateY(-50%); text-align: right;
+    top: 41%;  right: 3.2%;
+    width: 100%; 
+}
+
+
+
+
+
+.texto-encima-div h2{     font-family: "Manuale"; 
+   color: white;   font-size: clamp(3.5vw,9vh,4vh);
+}
+
+
+
+
+
+.h4-somos-especialistas{ filter: drop-shadow(0px 1vh 0vh rgb(219, 219, 219));
+    background-color: rgb(255, 255, 255); padding-top: 12vh;
+    text-align: center; 
+ font-family: "Manuale";  font-size: clamp(2.3vw,3.1vh,3.1vh);
+padding-bottom: 10vh; 
+}
+
+
+.section-somos-especialistas{display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+ align-items: center; column-gap: 13vh;
+ row-gap: 3vh;
+justify-content: center;
+place-items: center;
+padding-top: 13vh;
+padding-bottom: 13vh;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+
+.div-somos-especialistas h3{
+ font-family: "Manuale" ; 
+  color: white;  
+font-size: clamp(1.5vw,2.5vh,2.5vh);
+font-weight: 900;
+  z-index: 1; 
+
+
+}
+
+
+
+.div-somos-especialistas {  place-items: center;
+background: green; border-radius: 1.6vh; 
+width: 48vh; height: 30vh;
+align-items: center; display: flex;
+justify-content: center;
+
+position: relative;
+
+background-position: center;
+background-size: cover;
+}
+
+
+
+.div-somos-especialistas:hover{
+    box-shadow: 0px 0px 1vh black;
+}
+
+
+
+
+.Texto-img-div{
+
+}
+
+.div-somos-especialistas:nth-child(1){
+background-image: url(/imgs/img-laboral-1.jpg);
+
+}
+
+.div-somos-especialistas:nth-child(2){
+background-image: url(/imgs/img-laboral-2.jpg);
+
+}
+
+
+.div-somos-especialistas:nth-child(3){
+background-image: url(/imgs/img-laboral-3.jpg);
+
+}
+
+.div-somos-especialistas:nth-child(4){
+background-image: url(/imgs/img-laboral-4.jpg);
+
+}
+
+.div-somos-especialistas:nth-child(5){
+background-image: url(/imgs/img-laboral-5.jpg);
+
+}
+
+.div-somos-especialistas:nth-child(6){
+background-image: url(/imgs/img-laboral-6.jpg);
+
+}
+
+
+
+
+
+
+.div-somos-especialistas::before{
+    content: "";
+    position: absolute;
+
+
+
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.712); 
+    z-index: 1;
+    border-radius: 1.2vh;
+}
+
+
+
+
+
+
+
+
+.sectionasesoria{
+place-items: center;
+margin-top: 15vh;
+justify-content: center;
+display: flex; column-gap: 6vh;
+
+}
+
+.div-texto-solicitar {
+font-family: "Manuale";
+width: 50vh; height: 67vh; 
+}
+.div-img-solicitar img{ height: 100%; object-fit: cover;
+width: 100%; 
+}
+
+
+.div-texto-solicitar a {
+font-family: "Manuale"; font-weight: 700;
+color: rgb(255, 255, 255); font-size: 2.5vh;
+background: green; padding: 1.4vh  2vh 1.4vh 2vh;
+text-decoration: none; 
+background: linear-gradient(54deg,rgb(22, 44, 46),rgb(7, 131, 114),black);
+   background-size: 200% 100%; 
+ animation:  anima 6s linear infinite;   
+}
+
+
+
+.div-texto-solicitar h5{ 
+font-size: 2vh; color: green;
+}
+
+.div-texto-solicitar h1{ font-size: 5vh;
+
+}
+
+
+.div-texto-solicitar p{ margin-top: 2vh;
+font-size: 2.5vh;  margin-bottom: 9vh;
+}
+
+
+.div-img-solicitar{width: 50vh; height:67vh ;
+}
+
+
+
+.div-texto-solicitar a:hover{
+box-shadow: 0px 0px 1vh rgb(0, 151, 151); 
+}
+
+
+
+
+@keyframes anima{
+    0%{
+        background-position: 0% 50%;
+    }
+
+50%{
+        background-position: 100% 50%;
+}
+
+      100%{
+        background-position: 0% 50%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sectionmapa{
+
+padding-top: 8vh;
+
+}
+
+
+
+.iframe-map{ margin-top: 15vh; margin-bottom: -1vh;
+    width: 100%; height: 60vh;
+}
+
+
+.containerh4mapa h4{
+ 
+padding-bottom: 0vh;
+padding-top: 19vh;
+    font-size: 4vh;
+ font-family: "Manuale";
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contactosection {
+ 
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+color: white;
+
+
+place-items: center;
+ background-color: rgb(0, 0, 0);
+
+
+padding-bottom: 10vh;
+
+column-gap: 0vh;
+
+
+}
+
+.contactosection a:hover {
+    box-shadow: 0 0 10px rgb(5, 110, 124);
+    border-radius: 10px;
+}
+
+
+.contenedorsection{ width: 100%;
+    display: flex; 
+    flex-direction: column;
+}
+
+
+
+.contactoform a{
+    display: flex;
+width: 35vh;
+    text-decoration: none;
+    color: black;
+
+padding-bottom: 4vh;
+}
+
+
+
+.contactoform img {
+    width: 5vh; 
+    height: 5vh;
+
+}
+
+.contactoform span {
+    font-size: 2vh;
+ font-family: "Manuale";
+   padding-left: 1vh;
+color: rgb(255, 255, 255);
+
+}
+
+.textcontacto { 
+background: radial-gradient(rgb(0, 104, 86),rgb(233, 230, 191));
+
+   
+
+ font-family: "Manuale";
+    text-align: center;
+
+
+ font-size: 6vh;
+  padding-top: 17vh;
+-webkit-text-fill-color: transparent;
+-webkit-background-clip: text;
+animation: ani 5s linear infinite;
+background-size: 200% ;  
+
+  padding-bottom: 10vh;
+}
+
+
+
+.contactoform{  
+
+ place-items: center;
+    margin-top: 1vh; width: 35vh;
+}
+
+
+
+.div-titulo-contacto{ 
+    background-color: rgb(0, 0, 0);
+}
+
+
+@keyframes ani{
+    0%{ 
+        background-position:   9% 100%;
+    }
+    50%{
+        background-position: 200% 100% ;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+
+
+
+
+
+body{
+    background: rgb(255, 255, 255);
+}
+
+
+
+@media(width < 990px){
+
+
+
+a,label, button, input, [role="button"], [tabindex] {
+  -webkit-tap-highlight-color: transparent; 
+  tap-highlight-color: transparent; 
+  outline: none; 
+  user-select: none; 
+}
+
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 1vh; margin-left: 1vh;
+}
+
+
+.direccion{
+    max-width: 60%;
+}
+
+
+    .header-nav{
+        display: none;
+    }
+
+.labelicon{
+    background-image: var(--img-menu);
+ width: 6vh;
+    height: 6vh; 
+    cursor: pointer;
+  display: block;
+  background-size: contain;
+  background-position: center;
+  right: 4vh; top:1.6vh ;
+transform: translate(-50% -30%);
+transition: background-image 1.5s;
+  position: absolute;
+
+
+}
+
+.navmobile{
+    display: none;
+}
+
+
+.checkinput{
+    display: none;
+}
+
+
+.divmenuicon{
+display: block;
+
+--img-menu: url(/imgs/claromenu.png);
+
+}
+
+
+.divmenuicon:has(.checkinput:checked){
+
+--img-menu: url(/imgs/salirmenu.png);
+
+}
+
+.divmenuicon:has(.checkinput:checked) .navmobile{
+    display: flex;
+    flex-direction: column;
+    background: black;
+    position: absolute; top: 9vh;
+  left: 0;
+        font-family: "Manuale";
+z-index: 122; padding-top: 2vh; padding-bottom: 0.5vh;
+width: 100%;
+}
+
+
+
+.labeldrop{
+        font-size: 2.1vh; cursor: pointer;  color: antiquewhite;
+ display: flex;  padding-top: 2vh; padding-bottom: 2vh;
+        font-family: "Manuale";  padding-left: 3vh;
+}
+
+.amobile{  
+font-size: 2.1vh; cursor: pointer;
+ display: flex; flex-direction: column; 
+        font-family: "Manuale"; padding-left: 3vh;  color: antiquewhite;
+padding-top: 2vh; padding-bottom: 2vh; text-decoration: none;
+}
+
+
+
+.navmobile{
+   
+}
+
+.caer-contenido-mobile{ 
+    position: relative;
+font-size: 2.1vh; cursor: pointer;
+padding-left: 3vh;
+        font-family: "Manuale";
+display: none; margin-top: 2vh;
+
+
+
+}
+
+.xd::after{
+    content: "▼"; 
+    color: green; font-size:2vh; padding-left: 1vh; text-align: center;
+}
+
+
+.amobiledropdown{
+font-size: 1.9vh; cursor: pointer;
+color: rgb(15, 192, 133);
+        font-family: "Manuale";
+ margin-bottom: 3vh;  
+    display: flex;  text-decoration: none;
+}
+
+
+.xd{
+
+   font-size: 0vh;
+
+}
+
+
+.checkdropdown{
+    display: none;
+}
+
+
+.checkdropdown:checked ~.caer-contenido-mobile{
+    display: block; 
+}
+
+
+.checkdropdown:checked  + .labeldrop .xd::after{
+       content: "▲";  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.diviconocheck{
+
+
+margin-left: 5%; margin-right: 5%;
+}
+
+
+
+
+
+
+
+.diviconocheck{  padding-bottom: 6vh;
+display: flex; align-items: center;
+}
+
+
+
+
+
+
+
+.sectionasesoria{
+place-items: center;
+margin-top: 6vh;
+grid-template-columns: 1fr;
+display: grid; column-gap: 2vh;
+}
+
+
+
+
+
+.div-texto-solicitar {
+font-family: "Manuale"; margin-left: 5vh; margin-right: 5vh;
+width: 100%; height: 67vh; 
+}
+
+.div-texto-solicitar {
+max-width: 80%;
+}
+
+.div-img-solicitar { height: 24vh;   margin-top: -3.2vh;
+width: 90%;    margin-left: 5vh; margin-right: 5vh;
+
+}
+
+
+
+
+
+
+.div-texto-solicitar a {
+ font-size: 2vh;
+}
+
+
+
+
+
+
+
+
+.contactosection {
+ 
+display: grid;
+grid-template-columns: 1fr ;
+color: white;
+
+ background-color: rgb(0, 0, 0);
+
+
+padding-bottom: 10vh;
+
+
+
+
+}
+
+
+
+
+
+
+
+.texto-encima-div{
+    position: absolute;
+    transform: translateY(-50%); text-align: right;
+    top: 74%;  right: 7%;
+    width: 100%; 
+}
+
+
+.div-somos-especialistas {  place-items: center;
+background: green; border-radius: 1.6vh; 
+ height: 30vh; width: 90%;
+align-items: center; display: flex;
+justify-content: center;
+margin-right: 5%; margin-left: 5%;
+position: relative;
+
+background-position: center;
+background-size: cover;
+}
+
+
+
+.section-somos-especialistas{
+display: grid;
+grid-template-columns: 1fr ;
+padding-top: 6vh;
+padding-bottom: 0vh;
+
+}
+
+
+
+.sectionmapa{
+    margin-top: -16vh; 
+}
+
+
+
+.iframe-map{ margin-top: 10vh; margin-bottom: 0vh;
+    width: 100%; height: 60vh;
+}
+
+
+.div-titulo-contacto{
+    margin-top: -10.9vh; margin-bottom: -4vh;
+}
+
+
+
+
+
+
+.h4-somos-especialistas{
+    margin-left: 5%;    margin-right: 5%;
+padding-top: 6vh; border-radius: 0vh;
+    padding-bottom: 3vh;
+}
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+@media only screen and (orientation: landscape) and (max-device-width: 978px) {
+    .header-container {
+
+  height: 17vh;
+
+}
+
+
+.location-icon {
+    height: 8vh;
+    width: 8vh;
+}
+
+
+
+.direccion { 
+
+    font-size: 3.5vh; 
+}
+
+.labelicon{
+ top:6.3vh ;
+
+width: 9vh;
+    height: 9vh; 
+
+}
+
+
+.divmenuicon:has(.checkinput:checked) .navmobile{
+    display: flex;
+    flex-direction: column;
+    background: black;
+    position: absolute; top: 19vh;
+  left: 0;
+        font-family: "Manuale";
+z-index: 122; padding-top: 2vh; padding-bottom: 0.5vh;
+width: 100%;
+}
+
+
+.amobiledropdown{
+    font-size: 4vh;
+}
+
+
+.amobile{
+    font-size: 4.7vh;
+}
+
+.labeldrop{
+    font-size: 4.7vh;
+}
+
+
+.xd::after{
+    content: "▼"; 
+    color: green; font-size:5.5vh; padding-left: 1vh; text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+.contactosection {
+ 
+display: grid;
+grid-template-columns: 1fr 1fr 1fr ;
+color: white;
+
+ background-color: rgb(0, 0, 0);
+
+
+padding-bottom: 4vh;
+
+
+}
+
+.textcontacto{
+  padding-top: 20.7vh; padding-bottom: 11vh;
+}
+
+
+.contactoform span {
+    font-size: 3.5vh;
+
+
+}
+
+.contactoform img {
+    width: 7vh; 
+    height: 7vh;
+
+}
+
+
+
+
+.section-somos-especialistas{
+margin-top: 4vh;
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+}
+
+.div-somos-especialistas h3{
+font-size: 5.5vh;
+}
+
+
+.div-somos-especialistas {
+width: 70vh;
+height: 40vh;
+}
+
+
+
+.divportada img{
+    width: 100%;
+    height: 58vh;
+    object-fit: cover;
+
+
+ filter: contrast(2.1) brightness(0.3) hue-rotate(-9deg)  ;
+
+
+
+
+}
+
+
+
+
+
+.h4-somos-especialistas{
+    font-size: 5.9vh; padding-bottom: 3vh;
+}
+
+
+.texto-encima-div h2{
+font-size: 10vh;
+}
+
+
+.sectionasesoria{
+    display: grid; margin-top: 15vh;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+
+
+
+.div-texto-solicitar h5{
+font-size: 5vh;
+}
+
+.div-texto-solicitar a{
+font-size: 5vh;
+padding: 4vh 4vh 4vh 4vh;
+}
+
+
+.div-texto-solicitar h1{
+font-size: 7vh;
+}
+
+.div-texto-solicitar p{
+font-size: 5vh; max-width: 100%;
+}
+
+.div-texto-solicitar {
+width: 100%; 
+}
+
+
+
+.containerh4mapa h4{
+ padding-top: 46vh;
+ font-size: 8vh;
+}
+
+
+.div-img-solicitar{ align-items: center; display: flex;
+
+    justify-content: center; place-items: center;
+}
+
+.div-img-solicitar img{ height: 60vh;  margin-top: 5vh;
+}
+
+
+.containerh4mapa {
+    padding-bottom: 5vh;
+}
+
+
+
+}
+
+
+
+
+
+
+

@@ -1,0 +1,1633 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.divmenuicon{
+  display: none;
+}
+
+
+
+
+
+.header {
+    background: linear-gradient(rgb(0, 0, 0),rgb(0, 0, 0));
+    display: flex;
+    align-items: center;
+    padding: 1.8vh;
+}
+
+.header-container {
+    width: 100%;
+  height: 6vh;
+    margin: 0 auto;
+    display: flex;
+  justify-content: space-between;
+
+    align-items: center;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 1vh; margin-left: 4vh;
+}
+
+.location-icon {
+    height: 4.9vh;
+    width: auto;
+}
+
+.direccion { color: antiquewhite;
+    font-family: "Manuale"; padding-left: 1vh;
+    font-size: 1.9vh; margin-right: 5vh;
+}
+
+.header-nav {
+
+    gap: 3vh;  
+}
+
+.anav { 
+    font-family: "Manuale";
+background-color: transparent;
+border: transparent;   text-align: center;
+border-radius: 10px;  
+  height: 5vh; margin-right: 7vh;
+  width:12.9vh; 
+
+    cursor: pointer; color: antiquewhite;
+ font-size: 2vh; text-decoration: none;
+}
+
+.anav:hover {
+font-weight: 900;
+
+}
+
+
+.a-caer:hover{ filter: drop-shadow(0px 0px 0.1vh gray);
+    font-weight: 600;
+}
+
+
+
+.a-caer{ 
+    text-decoration: none; padding-top: 4vh;
+}
+
+
+.btnareas{  
+
+}
+
+
+.div-areas-abajo{
+position: relative; padding-top: 25px;
+padding-bottom: 25px; 
+display: inline-block; 
+}
+
+
+
+.a-caer{  color: antiquewhite;
+    text-decoration: none;
+}
+
+.caer-areas{ 
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+
+    font-family: "Manuale";
+display: block;   border-top: 0.4vh solid rgb(1, 175, 59); 
+position: absolute;   
+margin-top:9%;   opacity: 0; /* Initially hidden */
+padding-left: 1.5vh;
+font-size: 1.9vh; 
+padding-bottom: 4.5vh; border-radius: 1vh;
+padding-right: 1.5vh;
+transform: translate(-50% -50%);
+  background: black;
+margin-left: -5vh;
+}
+
+.div-areas-abajo:hover .caer-areas{
+    display: flex; flex-direction: column;
+cursor: pointer;  
+
+    z-index: 12;
+ background: black;
+opacity: 1; 
+    visibility: visible;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.portadaimg{
+filter: brightness(0.5) contrast(1.1);
+
+object-fit: cover;
+width: 100%;
+position: relative;
+height:  91.5vh;
+}
+
+.contenedortextoencima{
+    background: rgba(54, 30, 30, 0.459) ;
+   border-radius: 15px;
+    position: absolute;
+    transform: translate(-50% , -50%);
+    top: 47%;
+max-width: 65%;
+  text-align: center;
+width: 100%;
+padding: 1vh;
+letter-spacing: 1.6px;
+left: 50%; padding-bottom: 3vh;
+
+}
+
+.nuestrotext{text-align: center;
+font-size: clamp(2.3vw,3.2vh,3.6vh);
+font-family: "Enriqueta";
+padding: 4vh;
+color: rgb(217, 228, 188);
+}
+
+
+.textsomos{
+    font-size: clamp(1.7vw,3vh,2.8vh);
+font-family: "Didact Gothic";
+    color: white; white-space: 3px;
+}
+
+
+
+.sectionportada{ 
+    width: auto ; ;
+}
+
+
+.casosganados{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+position: absolute;
+top: 1vh;
+   grid-template-rows: 24vh; 
+top: 90vh;
+transform: translate(-50% , -50%);
+width: 100%;
+max-width: 85%;
+left: 50%;
+
+}
+
+
+.casosganados p{
+    color: white;
+text-align: center;
+
+padding-top: 3vh;
+font-size: clamp(2.4vh,1.7vw,0.9vh);
+  font-family: "Didact Gothic";
+}
+
+
+
+.textrun{
+    font-size: 3.1vh;
+    color: rgb(39, 202, 120);
+    text-align: center; padding-top:clamp(5vh,4vh,1vh) ;
+    font-family: "Didact Gothic";
+}
+
+
+
+
+
+
+
+.sectionclientes h4{
+     text-align: center;
+ font-family: "Manuale";
+font-size: 4vh;
+padding-top:13vh ;
+padding-bottom: 13vh;
+}
+
+.contenedorclientes{
+width: 100%; 
+background: linear-gradient(524deg,white , rgba(255, 248, 231, 0.87),white  );
+box-shadow: 2vh 0.8vh 6.8vh rgb(202, 202, 202);
+height: 25vh;
+display: flex;
+justify-content: center;
+ height: auto; width: auto; 
+place-items: center;
+flex-wrap: wrap;
+background-size:200% 100% ;
+
+animation: anima 4s linear infinite;
+
+}
+
+
+.sectionclientes img{ 
+width: 17vh;
+height: 17vh;
+
+
+
+
+}
+
+.div-img-cliente{
+    margin: 0 4vh;
+
+    display: flex;
+flex-direction: row; place-items: center;
+width: 19vh; justify-content: center;
+height: 18vh; align-items: center;
+}
+
+
+
+
+
+
+
+
+.especializaciones{
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 44vh));
+    grid-template-rows:40.3vh ;
+    column-gap:10vh ;
+      row-gap:6.4vh ;
+
+margin-top: 13vh;
+ background-color: rgba(255, 248, 231, 0.87);
+
+
+justify-content: center;
+ height: auto; width: auto; 
+place-items: center;
+ margin-left: auto;
+    margin-right: auto;
+   padding-bottom: 10vh;
+
+}
+
+.especializaciones h4{
+text-align: center;
+ font-family: "Manuale";
+padding: 2.9vh;
+font-size: clamp(2.4vh,1.7vw,0.9vh);
+
+}
+
+
+.area{
+   border-radius: 15px;    box-shadow: 0 0 10px rgba(0, 0, 0, 0.192);
+    color: rgb(78, 64, 0);
+   background-color: rgba(248, 235, 201, 0.87);
+
+height: 43vh;
+
+}
+
+.descripcionarea{
+    font-family: "Poiret One";
+letter-spacing: 1.4px;
+padding-top: 1.7vh; text-align: center;
+color: rgb(0, 0, 0);
+
+padding-bottom: 1.9vh; padding-left: 1.1vh;  padding-right: 1.1vh;
+font-size: clamp(0.9vw,1.8vh,2vh);
+font-weight: 700;
+}
+
+
+
+.textnuestrasespecializaciones{
+    text-align: center;
+
+    padding-top: 12vh;
+padding-bottom: 12vh;
+    color: white;
+    font-size:4vh;
+ font-family: "Manuale"; border-bottom: 1vh solid rgb(238, 229, 218);
+color: rgb(0, 0, 0);
+ background-color: rgba(255, 248, 231, 0.87);
+}
+
+body{   background-color: rgba(255, 248, 231, 0.87);}
+
+
+.imgesp:hover{
+    box-shadow:  1px 1px 23px rgb(160, 152, 152);
+}
+
+
+
+.imgesp{
+    display: block;
+    margin: 0 auto;
+  height: clamp(14vh,18vh,144vh);
+filter: brightness(0.9) contrast(0.8);
+
+}
+.imgestado{
+object-fit: cover;
+
+
+     width: 90%;
+}
+
+.imglaboral{
+object-fit: cover;
+ 
+
+     width: 90%;
+}
+
+
+.imgimmobiliario{
+object-fit: cover;
+
+
+     width: 90%;
+}
+.imgcivil{
+object-fit: cover;
+
+
+     width: 90%;
+}
+
+.imgfamiliar{
+object-fit: cover;
+
+ 
+     width: 90%;
+}
+
+.imgpenal{
+object-fit: cover;
+
+
+     width: 90%;
+}
+
+
+
+
+
+
+
+
+.section-exp{ position: relative;
+margin-bottom: -1vh;
+}
+
+.section-exp h2{
+text-align: center;
+font-size: clamp(3vw,4vh,4vh); color: white;
+  font-family: "Manuale"; 
+ font-weight: 900;
+}
+
+
+.contenedor-exp{  
+position: absolute; text-align: center;
+transform: translate(-50%-50%); width: 100%;
+top:25%;   margin-right: 10%;
+}
+
+
+.section-exp img{
+    height: 46vh;
+
+
+    filter: brightness(0.4)  contrast(2)hue-rotate(-10deg) ;
+    width: 100%;
+
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+
+.sectionreunete{
+padding-bottom: 6.4vh;
+padding-top: 6.4vh;
+background-color: rgb(0, 0, 0);
+}
+
+
+
+
+.sectionreunete h3{
+    text-align: center;
+ margin-left: 5%; margin-right: 5%;
+padding-top: 10vh;
+font-size: 4vh; color: rgb(1, 192, 32);
+ font-family: "Manuale";
+font-weight: 800;
+}
+
+
+
+
+.sectionreunete h2{
+    text-align: center;
+margin-left: 10%; margin-right: 10%;
+padding-top: 5vh;  font-weight: 500;
+font-size: clamp(1.2vw,2.7vh,2.5vh); color: rgb(255, 255, 255);
+ font-family: "Manuale";
+
+}
+
+
+.diviconocheck img{ 
+    width: 7.4vh; height: 7.4vh; 
+    align-items: center;
+    place-content: center;
+    place-items: center;  margin-left: 11.3%;
+    justify-content: center;
+    justify-content: center;
+}
+
+
+.diviconocheck{    display: flex;
+flex-direction: row;
+    padding-bottom: 6vh;  
+
+width: 80%;
+}
+
+
+
+.divtexticonocheck{ 
+display: flex;align-items: center;
+ width: 1003%; height: auto;
+}
+
+
+.divtexticonocheck p{ color: rgb(9, 231, 127);
+max-width: 100%; 
+padding-left: 1.7vh;
+display: flex;
+font-size: clamp(1.4vw,2.3vh,2.3vh);   font-family: "Manuale";
+}
+
+
+
+
+
+.containersectionreunete{
+
+ display: grid; place-items: center;
+
+padding-top: 13vh; padding-bottom: 5vh;
+ grid-template-columns: 1fr 1fr;
+}
+
+.a-solicitar{
+background: rgb(24, 88, 38);
+ color:white;
+padding-top: 1.4vh; font-size: 2.8vh; 
+padding-left: 4vh;  font-weight: 400;
+padding-right: 4vh; border-radius: 0.8vh;
+padding-bottom: 1.4vh;
+text-decoration: none;
+background: linear-gradient(54deg,rgb(0, 0, 0),rgb(11, 143, 121),rgb(0, 0, 0));
+background-size:200% 100% ;
+animation: anima 5s ease infinite;
+cursor: pointer; margin-bottom: 4vh;
+}
+
+
+.a-solicitar:hover{
+box-shadow: 0px 0px 1vh white;
+}
+
+
+
+.div-solicitar{
+    margin-top: 2.6vh;
+display: flex;
+}
+
+
+
+.contenedor-solicitar{
+ 
+align-items: center; 
+display: flex; justify-content: center;
+place-items: center;
+
+}
+
+
+
+ @keyframes anima{
+
+0%{
+    background-position: 0% 50%;
+}
+
+50%{
+    background-position: 100% 50%;
+}
+
+100%{
+    background-position: 0% 50%;
+}
+
+
+
+ }
+
+
+
+
+.h4-testimonio{
+     text-align: center;
+margin-left: 5%;
+margin-right: 5%;
+padding-top: 18vh;
+font-size: 4vh; padding-bottom: 15vh;
+ font-family: "Manuale";
+font-weight: 800;
+ 
+}
+
+
+
+
+
+.section-testimonios{ display: grid;
+
+    grid-template-columns: repeat(auto-fit , minmax(350px ,1fr));
+padding-top: 0vh; padding-bottom: 9vh; 
+place-items: center;
+column-gap: 1.5vh;  box-shadow: 0px 0px 1vh rgb(0, 0, 0);
+row-gap: 5vh;  border-radius: 4vh;
+background:linear-gradient(rgb(19, 85, 85),rgb(0, 0, 0));
+margin-left: 3%; margin-right: 3%;
+}
+
+
+
+#text-cliente{
+
+
+    color: aqua;
+
+padding-left: 1.2vh;
+
+text-align: center;
+font-size: 1.5vh;
+
+}
+
+.divs-testimonios p{
+
+text-align: center;
+ font-family: "Manuale";
+ font-size: 1.8vh;
+padding-bottom: 4vh;
+ color: rgb(255, 255, 255);
+}
+
+
+
+
+.div-text-cliente{
+justify-content: center;
+    display: flex; flex-direction: column;
+align-items: center;
+
+
+ padding-top: 3vh;
+}
+
+
+.contenedor-img-testimonio{
+
+    display: flex;
+align-items: center; width: 100%;
+justify-content: center;
+
+
+
+}
+
+
+
+
+.divs-testimonios{ 
+border-radius: 1.9vh;
+margin-top: 9vh;
+
+display: flex;
+
+flex-direction: column;
+
+justify-content: space-between;
+background-color: aqua;
+height: 38vh; max-width: 50vh;
+padding: 4vh 4vh 4vh 4vh;
+
+}
+
+
+
+
+
+.estrellas-text{
+    padding-bottom: 2vh;
+}
+
+
+
+.divs-testimonios img{
+width: 7vh;
+
+}
+
+
+.divs-testimonios:nth-child(3){
+background: linear-gradient(rgb(26, 100, 90),rgb(0, 51, 48));
+}
+
+
+.divs-testimonios:nth-child(2){
+background: linear-gradient(rgb(4, 110, 94),rgb(0, 51, 48));
+}
+
+.divs-testimonios:nth-child(1){
+background: linear-gradient(rgb(0, 121, 105),rgb(0, 51, 48));
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sectionmapa{
+
+padding-top: 14vh;
+
+}
+
+
+
+.iframe-map{ margin-top: 15vh; margin-bottom: -1vh;
+    width: 100%; height: 60vh;
+}
+
+
+.containerh4mapa h4{
+ 
+padding-bottom: 0vh;
+padding-top: 2vh;
+    font-size: 4vh;
+ font-family: "Manuale";
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contactosection {
+ 
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+color: white;
+
+
+place-items: center;
+ background-color: rgb(0, 0, 0);
+
+
+padding-bottom: 10vh;
+
+column-gap: 0vh;
+
+
+}
+
+.contactosection a:hover {
+    box-shadow: 0 0 10px rgb(5, 110, 124);
+    border-radius: 10px;
+}
+
+
+.contenedorsection{ width: 100%;
+    display: flex; 
+    flex-direction: column;
+}
+
+
+
+.contactoform a{
+    display: flex;
+width: 35vh;
+    text-decoration: none;
+    color: black;
+
+padding-bottom: 4vh;
+}
+
+
+
+.contactoform img {
+    width: 5vh; 
+    height: 5vh;
+
+}
+
+.contactoform span {
+    font-size: 2vh;
+ font-family: "Manuale";
+   padding-left: 1vh;
+color: rgb(255, 255, 255);
+
+}
+
+.textcontacto { 
+background: radial-gradient(rgb(0, 104, 86),rgb(233, 230, 191));
+
+   
+
+ font-family: "Manuale";
+    text-align: center;
+
+
+ font-size: 6vh;
+  padding-top: 17vh;
+-webkit-text-fill-color: transparent;
+-webkit-background-clip: text;
+animation: ani 5s linear infinite;
+background-size: 200% ;  
+
+  padding-bottom: 10vh;
+}
+
+
+
+.contactoform{  
+
+ place-items: center;
+    margin-top: 1vh; width: 35vh;
+}
+
+
+
+.div-titulo-contacto{
+    background-color: rgb(0, 0, 0);
+}
+
+@keyframes ani{
+    0%{ 
+        background-position:   9% 100%;
+    }
+    50%{
+        background-position: 200% 100% ;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+
+
+
+
+
+@media(width < 990px){
+
+
+
+a,label, button, input, [role="button"], [tabindex] {
+  -webkit-tap-highlight-color: transparent; 
+  tap-highlight-color: transparent; 
+  outline: none; 
+  user-select: none; 
+}
+
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 1vh; margin-left: 1vh;
+}
+
+
+.direccion{
+    max-width: 60%;
+}
+
+
+    .header-nav{
+        display: none;
+    }
+
+.labelicon{
+    background-image: var(--img-menu);
+ width: 6vh;
+    height: 6vh; 
+    cursor: pointer;
+  display: block;
+  background-size: contain;
+  background-position: center;
+  right: 4vh; top:1.6vh ;
+transform: translate(-50% -30%);
+transition: background-image 1.5s;
+  position: absolute;
+
+
+}
+
+.navmobile{
+    display: none;
+}
+
+
+.checkinput{
+    display: none;
+}
+
+
+.divmenuicon{
+display: block;
+
+--img-menu: url(/imgs/claromenu.png);
+
+}
+
+
+.divmenuicon:has(.checkinput:checked){
+
+--img-menu: url(/imgs/salirmenu.png);
+
+}
+
+.divmenuicon:has(.checkinput:checked) .navmobile{
+    display: flex;
+    flex-direction: column;
+    background: black;
+    position: absolute; top: 9vh;
+  left: 0;
+        font-family: "Manuale";
+z-index: 122; padding-top: 2vh; padding-bottom: 0.5vh;
+width: 100%;
+}
+
+
+
+.labeldrop{
+        font-size: 2.1vh; cursor: pointer;  color: antiquewhite;
+ display: flex;  padding-top: 2vh; padding-bottom: 2vh;
+        font-family: "Manuale";  padding-left: 3vh;
+}
+
+.amobile{  
+font-size: 2.1vh; cursor: pointer;
+ display: flex; flex-direction: column; 
+        font-family: "Manuale"; padding-left: 3vh;  color: antiquewhite;
+padding-top: 2vh; padding-bottom: 2vh; text-decoration: none;
+}
+
+
+
+.navmobile{
+   
+}
+
+.caer-contenido-mobile{ 
+    position: relative;
+font-size: 2.1vh; cursor: pointer;
+padding-left: 3vh;
+        font-family: "Manuale";
+display: none; margin-top: 2vh;
+
+
+
+}
+
+.xd::after{
+    content: "▼"; 
+    color: green; font-size:2vh; padding-left: 1vh; text-align: center;
+}
+
+
+.amobiledropdown{
+font-size: 1.9vh; cursor: pointer;
+color: rgb(15, 192, 133);
+        font-family: "Manuale";
+ margin-bottom: 3vh;  
+    display: flex;  text-decoration: none;
+}
+
+
+.xd{
+
+   font-size: 0vh;
+
+}
+
+
+.checkdropdown{
+    display: none;
+}
+
+
+.checkdropdown:checked ~.caer-contenido-mobile{
+    display: block; 
+}
+
+
+.checkdropdown:checked  + .labeldrop .xd::after{
+       content: "▲";  
+}
+
+
+
+.casosganados{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+position: absolute;
+top: 1vh;
+   grid-template-rows: 24vh; 
+top: 88vh;
+transform: translate(-50% , -50%);
+width: 100%;
+max-width: 95%;
+left: 52%;
+
+}
+
+
+
+
+
+
+
+
+.diviconocheck{
+
+
+margin-left: 5%; margin-right: 5%;
+}
+
+
+
+.containersectionreunete{
+    padding-top: 10vh;
+display: flex; padding-bottom: 2vh;
+flex-direction: column;
+
+}
+
+
+.area{
+   border-radius: 15px;    box-shadow: 0 0 10px rgba(0, 0, 0, 0.192);
+    color: rgb(78, 64, 0);
+   background-color: rgba(248, 235, 201, 0.87);
+max-width: 86%;
+height: 44vh;
+
+}
+
+.diviconocheck{  padding-bottom: 6vh;
+display: flex; align-items: center;
+}
+
+
+.containermapa {
+
+margin-left: 2%;
+margin-right: 2%;
+
+
+}
+
+
+
+
+
+
+
+
+#map {
+  height: 33vh; /* Altura fija para pruebas */
+  width: 100%; 
+
+border-radius:2vh ;
+
+margin-top: 1vh; margin-bottom: 7vh;
+}
+
+
+
+
+
+
+
+.diviconocheck img{ 
+    width: 7.4vh; height: 7.4vh; 
+    align-items: center;
+    place-content: center;
+    place-items: center;  margin-left: 1.3%;
+    justify-content: center;
+    justify-content: center;
+}
+
+
+.section-testimonios{ display: grid;
+
+    grid-template-columns: 1fr;
+padding-top: 8vh; padding-bottom: 5vh; 
+place-items: center;
+column-gap: 1.5vh;
+row-gap: 5vh; 
+margin-left: 0%;
+
+margin-right: 0%;
+}
+
+
+
+.divs-testimonios{ 
+border-radius: 1.9vh;
+margin-top: -2.6vh;
+
+display: flex;
+
+flex-direction: column;
+margin-left: 5%;
+margin-right: 5%;
+justify-content: space-between;
+background-color: aqua;
+height: 38vh; max-width: 50vh;
+padding: 4vh 4vh 4vh 4vh;
+
+}
+
+
+
+
+.contactosection {
+ 
+display: grid;
+grid-template-columns: 1fr ;
+color: white;
+ background-color: rgb(0, 0, 0);
+
+padding-bottom: 10vh;
+
+}
+
+
+
+
+.textnuestrasespecializaciones{
+    padding-top: 5vh;
+    padding-bottom: 4vh;
+}
+
+
+.especializaciones{
+
+margin-top: 7vh;
+
+   padding-bottom: 10vh;
+
+}
+
+
+.section-exp img{ 
+height: 23vh; object-fit: cover;
+}
+
+
+
+
+.sectionreunete{
+    margin-top: -11vh;
+}
+
+
+.sectionclientes h4{
+padding-top: 5.5vh; padding-bottom: 7.5vh;
+}
+
+
+
+
+.h4-testimonio{
+    padding-top: 8.7vh;
+    padding-bottom: 7vh;
+}
+
+
+
+
+.containerh4mapa h4{
+
+    margin-bottom: -8.3vh;
+    margin-top: -8.3vh;
+}
+
+
+
+
+.textcontacto{
+    padding-top: 6.2vh;
+    padding-bottom: 6.2vh;
+}
+
+
+
+
+}
+
+
+
+
+
+@media (width< 518px){
+    .contenedortextoencima{
+    background: rgba(0, 0, 0, 0.459) ;
+   border-radius: 15px;
+    position: absolute;
+    transform: translate(-50% , -50%);
+    top: 47%;
+max-width: 90%;
+  text-align: center;
+width: 100%;
+padding: 1vh;
+letter-spacing: 1.6px;
+left: 50%;
+padding-bottom: 2vh;
+
+
+
+}
+}
+
+
+
+@media only screen and (orientation: landscape) and (max-device-width: 978px) {
+    .header-container {
+
+  height: 17vh;
+
+}
+
+
+.location-icon {
+    height: 8vh;
+    width: 8vh;
+}
+
+
+
+.direccion { 
+
+    font-size: 3.5vh; 
+}
+
+.labelicon{
+ top:6.3vh ;
+
+width: 9vh;
+    height: 9vh; 
+
+}
+
+
+.divmenuicon:has(.checkinput:checked) .navmobile{
+    display: flex;
+    flex-direction: column;
+    background: black;
+    position: absolute; top: 19vh;
+  left: 0;
+        font-family: "Manuale";
+z-index: 122; padding-top: 2vh; padding-bottom: 0.5vh;
+width: 100%;
+}
+
+
+.amobiledropdown{
+    font-size: 4vh;
+}
+
+
+.amobile{
+    font-size: 4.7vh;
+}
+
+.labeldrop{
+    font-size: 4.7vh;
+}
+
+
+.xd::after{
+    content: "▼"; 
+    color: green; font-size:5.5vh; padding-left: 1vh; text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+.contactosection {
+ 
+display: grid;
+grid-template-columns: 1fr 1fr 1fr ;
+color: white;
+
+ background-color: rgb(0, 0, 0);
+
+
+padding-bottom: 4vh;
+
+
+}
+
+.textcontacto{
+  padding-top: 20.7vh; padding-bottom: 11vh;
+}
+
+
+.contactoform span {
+    font-size: 3.5vh;
+
+
+}
+
+.contactoform img {
+    width: 7vh; 
+    height: 7vh;
+
+}
+
+
+
+
+.section-somos-especialistas{
+margin-top: 4vh;
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+}
+
+.div-somos-especialistas h3{
+font-size: 5.5vh;
+}
+
+
+.div-somos-especialistas {
+width: 70vh;
+height: 40vh;
+}
+
+
+
+.divportada img{
+    width: 100%;
+    height: 58vh;
+    object-fit: cover;
+
+
+ filter: contrast(2.1) brightness(0.3) hue-rotate(-9deg)  ;
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+.containerh4mapa h4{
+ padding-top: 70vh;
+ font-size: 8vh;
+}
+
+
+.div-img-solicitar{ align-items: center; display: flex;
+
+    justify-content: center; place-items: center;
+}
+
+.div-img-solicitar img{ height: 60vh;  margin-top: 5vh;
+}
+
+
+.containerh4mapa {
+    padding-bottom: 5vh;
+}
+
+.textrun{
+    font-size: 5vh;
+    color: rgb(39, 202, 120);
+    text-align: center; padding-top:clamp(5vh,4vh,1vh) ;
+    font-family: "Didact Gothic";
+}
+
+.casosganados p{
+    color: white;
+text-align: center;
+
+padding-top: 3vh;
+font-size: 5.1vh;
+  font-family: "Didact Gothic";
+}
+
+
+
+.textnuestrasespecializaciones{
+    font-size: 6vh;
+}
+
+
+
+.area h4{
+    font-size: 5vh;
+}
+
+.descripcionarea{
+    font-size: 4vh; padding-top: 2vh;
+}
+
+
+.area{
+width: 69vh;
+
+height: 70vh;
+
+}
+
+.especializaciones{
+    display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows:66.3vh ;
+    column-gap:6vh ;
+      row-gap:6.4vh ;
+
+margin-top: 13vh;
+
+   padding-bottom: 10vh;
+
+}
+
+.section-exp img{
+    height: 46vh;
+
+
+    filter: brightness(0.4)  contrast(2)hue-rotate(-10deg) ;
+    width: 100%;
+
+    object-fit: cover;
+}
+
+
+.section-exp h2{
+text-align: center;
+font-size: clamp(4.5vw,4vh,4vh); color: white;
+  font-family: "Manuale"; 
+ font-weight: 900;
+}
+
+
+.contenedor-exp{  
+position: absolute; text-align: center;
+transform: translate(-50%-50%); width: 100%;
+top:35%;   margin-right: 10%;
+}
+
+
+
+
+.sectionreunete{
+padding-bottom: 6.4vh;
+padding-top: 6.4vh;
+background-color: rgb(0, 0, 0);
+}
+
+
+
+
+.sectionreunete h3{
+    text-align: center;
+ margin-left: 5%; margin-right: 5%;
+padding-top: 10vh;
+font-size: 6.2vh; color: rgb(1, 192, 32);
+ font-family: "Manuale";
+font-weight: 800;
+}
+
+
+
+
+.sectionreunete h2{
+    text-align: center;
+margin-left: 10%; margin-right: 10%;
+padding-top: 5vh;  font-weight: 500;
+font-size: clamp(2vw,2.7vh,2.5vh); color: rgb(255, 255, 255);
+ font-family: "Manuale";
+
+}
+
+
+.diviconocheck img{ 
+    width: 8.4vh; height: 8.4vh; 
+    align-items: center;
+    place-content: center;
+    place-items: center;  margin-left: 11.3%;
+    justify-content: center;
+    justify-content: center;
+}
+
+
+.diviconocheck{    display: flex;
+flex-direction: row;
+    padding-bottom: 6vh;  
+
+width: 80%;
+}
+
+
+
+.divtexticonocheck{ 
+display: flex;align-items: center;
+ width: 1003%; height: auto;
+}
+
+
+.divtexticonocheck p{ color: rgb(9, 231, 127);
+max-width: 100%; 
+padding-left: 1.7vh;
+display: flex;
+font-size: clamp(1.9vw,2.3vh,2.3vh);   font-family: "Manuale";
+}
+
+
+
+
+
+.containersectionreunete{
+
+ display: grid; place-items: center;
+
+padding-top: 13vh; padding-bottom: 5vh;
+ grid-template-columns: 1fr 1fr;
+}
+
+.a-solicitar{
+
+padding-top: 1.8vh; font-size: 5vh; 
+padding-left: 5vh;  font-weight: 400;
+padding-right: 5vh; border-radius: 0.8vh;
+padding-bottom: 1.8vh;
+
+}
+
+
+
+.sectionclientes h4{
+    font-size: 5.6vh;
+}
+
+
+.h4-testimonio{
+        font-size: 5.6vh;
+}
+
+.section-testimonios{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 3vh;
+}
+
+
+.divs-testimonios img{
+width: 11vh;
+
+}
+
+
+.divs-testimonios{ 
+
+height: 68vh; max-width: 60vh;
+
+}
+
+#text-cliente{
+
+
+    color: aqua;
+
+
+
+text-align: center;
+font-size: 3vh;
+
+}
+
+.divs-testimonios p{
+
+text-align: center;
+ font-family: "Manuale";
+ font-size: 3.8vh;
+padding-bottom: 4vh;
+ color: rgb(255, 255, 255);
+}
+
+.sectionclientes img{ 
+width: 20vh;
+height: 20vh;
+
+
+
+
+}
+
+.div-img-cliente{
+    margin: 0 4vh;
+
+    display: flex;
+flex-direction: row; place-items: center;
+width: 21vh; justify-content: center;
+height: 21vh; align-items: center;
+}
+.containerh4mapa h4{
+    padding-top: 4.5vh;
+    padding-bottom: 4vh;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
